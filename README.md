@@ -14,7 +14,6 @@
 
 - 🔭 Currently building a **MERN stack project**
 - 🌱 Mastering **Docker** and **TypeScript**
-- 💬 Ask me about **React, Node.js, or MongoDB**
 - 📫 Reach me at **ngtrunghieu1534@gmail.com**
 - ⚡ Fun fact: I debug with `console.log` and I'm not ashamed
 
